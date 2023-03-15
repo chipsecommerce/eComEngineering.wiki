@@ -1,3 +1,3 @@
-Welcome to the eComE Engineering wiki!
+Welcome to the eCom Engineering wiki!
 
 Here you will find technical, process and standards documentation.
